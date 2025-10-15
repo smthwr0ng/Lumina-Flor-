@@ -1,0 +1,132 @@
+body {
+    background-color: #f7f3f6;
+    padding-top: 80px;
+    text-align: center;
+}
+
+.contact-section {
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-section .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: #DDA0DD;
+    outline: none;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #C71585;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #B22222;
+}
+
+.form-subtitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: #555;
+    text-align: center;
+    border-bottom: 1px dashed #ddd;
+    padding-bottom: 5px;
+}
+
+#checkout-product-details {
+    margin-bottom: 20px;
+}
+
+.product-item-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.product-item-summary p {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.summary-row span:last-child {
+    font-weight: 700;
+    color: #C71585;
+}
+ .contact-item {
+    display: flex;
+    margin-bottom: 10px; 
+    align-items: flex-start; 
+ }
+
+ .contact-label {
+    width: 100px; 
+    margin: left;
+    font-weight: bold; 
+}
+
+.contact-value {
+    flex-grow: 1; 
+    margin: left;
+    font-weight: normal; 
+}
